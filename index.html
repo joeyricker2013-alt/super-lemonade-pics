@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Super Lemonade</title>
+</head>
+
+<body style="background-color: lightyellow;">
+
+```
+<h1 style="text-align: center; font-size: 50px;">
+    🍋 Super Lemonade 🍋
+</h1>
+
+<center>
+    <img src="https://picsum.photos/300/200" width="300">
+</center>
+
+<p>The best lemonade in town!</p>
+
+<p>Only 50 cents per cup. Why not have 2 for 75 cents as a deal?</p>
+
+<p>Cold, fresh, and delicious.</p>
+
+<h2>Why Choose Us?</h2>
+
+<ul>
+    <li>Fresh lemons</li>
+    <li>Ice cold drinks</li>
+    <li>Friendly service</li>
+</ul>
+
+<a href="cart.html">
+    <button
+        style="font-size: 20px;"
+        onmouseover="this.style.backgroundColor='lime';"
+        onmouseout="this.style.backgroundColor='';">
+        Buy Now
+    </button>
+</a>
+
+<p id="message">
+    Click the button to get a special offer!
+</p>
+
+<button onclick="document.getElementById('message').innerHTML='Buy 4 lemonades for $1.75 or buy 3 lemonades and get a free cola!'">
+    Show Special Offer
+</button>
+
+<p id="counter">
+    Lemonades Sold: 0
+</p>
+
+<button onclick="
+    let current = document.getElementById('counter').innerHTML;
+    let number = parseInt(current.split(': ')[1]);
+    number = number + 1;
+    document.getElementById('counter').innerHTML = 'Lemonades Sold: ' + number;
+
+    if (number >= 10) {
+        document.getElementById('reward').innerHTML = '🎉 You sold 10 lemonades!';
+    }
+">
+    Sell a Lemonade
+</button>
+
+<p id="reward"></p>
+```
+<img src="lemonade.jpeg" width="300">
+    
+</body>
+</html>
